@@ -19,11 +19,13 @@
 ### question 3: Create an HTML document named "index.html" and place it in the source folder
 
 > Created index.html file
+![](https://github.com/Sreevallitata/Demo/blob/master/Documentation/index.png)
 
 ### Question 4: Write about your repository in README.MD file
 
 > In README.MD i have written that the demo repo has been created for ICP1, and also i have added the feedback link in README.
 
+![](https://github.com/Sreevallitata/Demo/blob/master/Documentation/readme.png)
 
 ### question 5: Fork an existing repository (Ex: https://github.com/angular/angular)
 
